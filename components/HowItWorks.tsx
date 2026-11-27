@@ -1,28 +1,28 @@
-const steps = [
+﻿const steps = [
   {
     number: "01",
-    icon: "🔍",
+    icon: "ðŸ”",
     title: "Choose Your Issue",
     description:
       "Tell us about your laptop problem and choose the service you need.",
   },
   {
     number: "02",
-    icon: "📅",
+    icon: "ðŸ“…",
     title: "Book a Service",
     description:
       "Send your service request and choose a convenient time for your service.",
   },
   {
     number: "03",
-    icon: "🛠️",
+    icon: "ðŸ› ï¸",
     title: "Expert Diagnosis",
     description:
       "Our technician checks your laptop and identifies the exact problem.",
   },
   {
     number: "04",
-    icon: "✅",
+    icon: "âœ…",
     title: "Get It Repaired",
     description:
       "Once approved, we complete the repair and get your laptop ready.",
@@ -53,7 +53,7 @@ export default function HowItWorks() {
         {/* Steps */}
         <div className="relative mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
 
-          {steps.map((step, index) => (
+          {steps.map((step) => (
             <div
               key={step.number}
               className="relative rounded-2xl border border-gray-200 bg-white p-7 text-center shadow-sm transition duration-300 hover:-translate-y-1 hover:border-green-500 hover:shadow-lg"

@@ -9,7 +9,38 @@ export const metadata: Metadata = {
   title: "Laptop Service Center in OMR Chennai | iFlow Systems",
   description:
     "iFlow Systems OMR Branch in Thoraipakkam offers expert laptop repair for all major brands. Free diagnosis, free pickup & drop, genuine-grade parts and 30-day service warranty.",
+  alternates: {
+    canonical: "https://iflowsystems.co.in/omr",
+  },
+  openGraph: {
+    title: "Laptop Service Center in OMR Chennai | iFlow Systems",
+    description: "Visit iFlow Systems OMR Thoraipakkam for expert laptop repair, free diagnosis, pickup and drop support.",
+    url: "https://iflowsystems.co.in/omr",
+    siteName: "iFlow Systems",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/hero-bg.png",
+        width: 1200,
+        height: 630,
+        alt: "Laptop Service Center in OMR Chennai | iFlow Systems",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Laptop Service Center in OMR Chennai | iFlow Systems",
+    description: "Visit iFlow Systems OMR Thoraipakkam for expert laptop repair, free diagnosis, pickup and drop support.",
+    images: ["/hero-bg.png"],
+  },
 };
+
+const branchAddress =
+  "3/828, Pillayar Kovil St, Mettukuppam, OMR, Thoraipakkam, Greater Chennai, Tamil Nadu 600097";
+
+const mapQuery = encodeURIComponent(branchAddress);
 
 const services = [
   "Laptop Screen Replacement",
@@ -42,8 +73,7 @@ const brands = ["Dell", "HP", "Lenovo", "Acer", "Asus"];
 const faqs = [
   {
     question: "Where is iFlow Systems OMR Branch located?",
-    answer:
-      "Our OMR Branch is located at 3/828, Pillayar Kovil St, Mettukuppam, OMR Road, Thoraipakkam, Chennai – 600097.",
+    answer: `Our OMR Branch is located at ${branchAddress}.`,
   },
   {
     question: "Do you provide free laptop diagnosis?",
@@ -53,7 +83,7 @@ const faqs = [
   {
     question: "Do you offer laptop pickup and drop in OMR?",
     answer:
-      "Yes. Free laptop pickup and drop is available across OMR and nearby service areas. Contact us to arrange a convenient pickup.",
+      "Yes. Free laptop pickup and drop is available across selected OMR and nearby service areas. Contact us to check availability and arrange a convenient pickup.",
   },
   {
     question: "Which laptop brands do you repair?",
@@ -78,14 +108,14 @@ export default function OMRPage() {
       <Navbar />
 
       {/* HERO */}
-      <section className="bg-gradient-to-br from-blue-50 via-white to-green-50 px-6 py-20 lg:px-8">
+      <section className="bg-gradient-to-br from-[#EAF4E2] via-white to-[#F1F3F0] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-4xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
-              IFLOW SYSTEMS · OMR BRANCH · THORAIPAKKAM
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
+              IFLOW SYSTEMS Â· OMR BRANCH Â· THORAIPAKKAM
             </p>
 
-            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-[#0B1F3A] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-gray-800 sm:text-5xl lg:text-6xl">
               Laptop Service Center in OMR, Chennai
             </h1>
 
@@ -93,15 +123,15 @@ export default function OMRPage() {
               Expert laptop repair at our OMR workshop in Thoraipakkam.
               All major brands, free diagnosis, genuine-grade parts and a
               30-day service warranty. Walk in or book a free pickup across
-              OMR areas.
+              selected OMR areas.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="tel:+917824000011"
-                className="rounded-full bg-blue-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-blue-800"
+                className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
               >
-                📞 Call OMR: 078240 00011
+                ðŸ“ž Call OMR: 078240 00011
               </a>
 
               <a
@@ -110,14 +140,14 @@ export default function OMRPage() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
               >
-                💬 WhatsApp
+                ðŸ’¬ WhatsApp
               </a>
 
               <Link
                 href="/book-service"
-                className="rounded-full border-2 border-blue-700 px-7 py-3.5 text-sm font-bold text-blue-700 transition hover:bg-blue-700 hover:text-white"
+                className="rounded-full border-2 border-green-700 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-700 hover:text-white"
               >
-                🚗 Book Free Pickup
+                ðŸš— Book Free Pickup
               </Link>
             </div>
           </div>
@@ -125,18 +155,18 @@ export default function OMRPage() {
           {/* STATS */}
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
-              ["⭐", "4.9★", "Google Rating"],
-              ["💬", "139+", "Reviews"],
-              ["🏆", "14+", "Years Expertise"],
-              ["💻", "20K+", "Laptops Repaired"],
-              ["🚗", "FREE", "Pickup & Drop"],
+              ["â­", "4.9â˜…", "Google Rating"],
+              ["ðŸ’¬", "139+", "Reviews"],
+              ["ðŸ†", "14+", "Years Expertise"],
+              ["ðŸ’»", "20K+", "Laptops Repaired"],
+              ["ðŸš—", "FREE", "Pickup & Drop"],
             ].map(([icon, value, label]) => (
               <div
                 key={label}
-                className="rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm"
+                className="rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-md"
               >
                 <div className="text-2xl">{icon}</div>
-                <div className="mt-2 text-2xl font-extrabold text-[#0B1F3A]">
+                <div className="mt-2 text-2xl font-extrabold text-gray-800">
                   {value}
                 </div>
                 <div className="mt-1 text-sm text-gray-500">{label}</div>
@@ -150,11 +180,11 @@ export default function OMRPage() {
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               OMR BRANCH
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               iFlow Systems Laptop Service Center in Thoraipakkam
             </h2>
 
@@ -165,73 +195,90 @@ export default function OMRPage() {
           </div>
 
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
-            {/* Address Card */}
-            <div className="rounded-3xl border border-gray-200 bg-[#F8FBFF] p-8">
-              <h3 className="text-2xl font-bold text-[#0B1F3A]">
-                📍 Branch Information
+            {/* ADDRESS AND MAP */}
+            <div className="rounded-3xl border border-gray-200 bg-[#F4F8F0] p-8">
+              <h3 className="text-2xl font-bold text-gray-800">
+                ðŸ“ Branch Information
               </h3>
 
               <div className="mt-6 space-y-5">
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Address
                   </p>
                   <p className="mt-1 leading-7 text-gray-600">
-                    3/828, Pillayar Kovil St, Mettukuppam, OMR Road,
-                    Thoraipakkam, Chennai – 600097
+                    {branchAddress}
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Phone
                   </p>
                   <a
                     href="tel:+917824000011"
-                    className="mt-1 inline-block font-semibold text-blue-700 hover:text-green-600"
+                    className="mt-1 inline-block font-semibold text-green-700 hover:text-green-900"
                   >
                     078240 00011
                   </a>
                 </div>
 
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Working Hours
                   </p>
                   <p className="mt-1 text-gray-600">
-                    Monday – Saturday: 10:00 AM – 9:00 PM
+                    Monday â€“ Saturday: 10:00 AM â€“ 9:00 PM
                     <br />
-                    Sunday: 11:00 AM – 5:00 PM
+                    Sunday: 11:00 AM â€“ 5:00 PM
                   </p>
                 </div>
               </div>
 
               <a
-                href="https://www.google.com/maps/search/?api=1&query=iFlow+Systems+Thoraipakkam+Chennai"
+                href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-7 inline-block rounded-full bg-blue-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+                className="mt-7 inline-block rounded-full bg-green-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-green-800"
               >
-                📍 Get Directions
+                ðŸ“ Get Directions
               </a>
+
+              {/* GOOGLE MAP */}
+              <div className="mt-8 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+                <iframe
+                  title="iFlow Systems OMR Branch Google Map"
+                  src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
+                  width="100%"
+                  height="320"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+
+              <p className="mt-3 text-center text-sm text-gray-500">
+                ðŸ“ Find our iFlow Systems OMR Branch in Thoraipakkam
+              </p>
             </div>
 
-            {/* Service Promise */}
-            <div className="rounded-3xl border border-green-100 bg-green-50 p-8">
-              <h3 className="text-2xl font-bold text-[#0B1F3A]">
+            {/* SERVICE PROMISE */}
+            <div className="rounded-3xl border border-green-100 bg-[#EAF4E2] p-8">
+              <h3 className="text-2xl font-bold text-gray-800">
                 Why Choose Our OMR Branch?
               </h3>
 
               <div className="mt-6 space-y-4">
                 {[
-                  "🔍 Free diagnosis before repair",
-                  "🚗 Free pickup and drop across OMR areas",
-                  "🔧 Experienced laptop repair technicians",
-                  "🛡️ 30-day service warranty",
-                  "⚡ Same-day repairs for many common issues",
-                  "🔬 Chip-level motherboard repair expertise",
-                  "💻 Dell, HP, Lenovo, Acer, Asus and other brands",
-                  "💰 Exact cost confirmed before repair",
+                  "ðŸ” Free diagnosis before repair",
+                  "ðŸš— Free pickup and drop across selected OMR areas",
+                  "ðŸ”§ Experienced laptop repair technicians",
+                  "ðŸ›¡ï¸ 30-day service warranty",
+                  "âš¡ Same-day repairs for many common issues",
+                  "ðŸ”¬ Chip-level motherboard repair expertise",
+                  "ðŸ’» Dell, HP, Lenovo, Acer, Asus and other brands",
+                  "ðŸ’° Exact cost confirmed before repair",
                 ].map((item) => (
                   <p key={item} className="text-gray-700">
                     {item}
@@ -244,14 +291,14 @@ export default function OMRPage() {
       </section>
 
       {/* SERVICES */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               LAPTOP REPAIR SERVICES
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               Complete Laptop Repair Services in OMR
             </h2>
 
@@ -268,11 +315,11 @@ export default function OMRPage() {
                 key={service}
                 className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-green-500 hover:shadow-lg"
               >
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-green-50 font-bold text-green-700">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EAF4E2] font-bold text-green-800">
                   {index + 1}
                 </div>
 
-                <h3 className="mt-5 text-lg font-bold text-[#0B1F3A]">
+                <h3 className="mt-5 text-lg font-bold text-gray-800">
                   {service}
                 </h3>
 
@@ -288,11 +335,11 @@ export default function OMRPage() {
       {/* BRANDS */}
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-5xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
             BRANDS WE SERVICE
           </p>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
             Laptop Brands We Repair in OMR
           </h2>
 
@@ -300,7 +347,7 @@ export default function OMRPage() {
             {brands.map((brand) => (
               <span
                 key={brand}
-                className="rounded-full border border-gray-200 bg-white px-7 py-3 font-bold text-[#0B1F3A] shadow-sm"
+                className="rounded-full border border-gray-200 bg-white px-7 py-3 font-bold text-gray-800 shadow-sm transition hover:border-green-500 hover:bg-[#F4F8F0]"
               >
                 {brand}
               </span>
@@ -315,20 +362,21 @@ export default function OMRPage() {
       </section>
 
       {/* AREAS SERVED */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               AREAS WE SERVE
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               Laptop Repair Across OMR, Chennai
             </h2>
 
             <p className="mt-4 text-gray-600">
               Our OMR branch serves customers across Thoraipakkam and
-              surrounding OMR areas with free pickup and drop.
+              surrounding OMR areas. Contact us to check free pickup and
+              drop availability in your area.
             </p>
           </div>
 
@@ -336,7 +384,7 @@ export default function OMRPage() {
             {areas.map((area) => (
               <span
                 key={area}
-                className="rounded-full border border-green-100 bg-white px-5 py-2.5 text-sm font-medium text-gray-700 shadow-sm"
+                className="rounded-full border border-green-100 bg-white px-5 py-2.5 text-sm font-medium text-gray-700 shadow-sm transition hover:border-green-500 hover:bg-[#EAF4E2]"
               >
                 {area}
               </span>
@@ -347,47 +395,47 @@ export default function OMRPage() {
 
       {/* FREE PICKUP CTA */}
       <section className="px-6 py-20 lg:px-8">
-        <div className="mx-auto max-w-5xl rounded-3xl bg-gradient-to-r from-blue-700 to-green-600 px-8 py-12 text-center text-white shadow-xl">
+        <div className="mx-auto max-w-5xl rounded-3xl bg-gradient-to-r from-green-700 to-[#80C41C] px-8 py-12 text-center text-white shadow-xl">
           <h2 className="text-3xl font-extrabold sm:text-4xl">
             Don&apos;t Want to Visit the Service Center?
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl text-white/90">
-            Book our free laptop pickup and drop service. We collect your
-            laptop, diagnose and repair it at our workshop, then deliver it
-            back after testing.
+          <p className="mx-auto mt-4 max-w-2xl text-white/95">
+            Book our free laptop pickup and drop service in selected service
+            areas. We collect your laptop, diagnose and repair it at our
+            workshop, then deliver it back after testing.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               href="/book-service"
-              className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-blue-700 transition hover:bg-gray-100"
+              className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-green-800 transition hover:bg-gray-100"
             >
-              🚗 Book Free Pickup
+              ðŸš— Book Free Pickup
             </Link>
 
             <a
               href="https://wa.me/917824000011"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-700"
+              className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
             >
-              💬 WhatsApp OMR
+              ðŸ’¬ WhatsApp OMR
             </a>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <div className="text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               FAQ
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
-              OMR Laptop Repair – Frequently Asked Questions
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
+              OMR Laptop Repair â€“ Frequently Asked Questions
             </h2>
           </div>
 
@@ -397,7 +445,7 @@ export default function OMRPage() {
                 key={faq.question}
                 className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
               >
-                <summary className="cursor-pointer list-none pr-6 text-lg font-bold text-[#0B1F3A]">
+                <summary className="cursor-pointer list-none pr-6 text-lg font-bold text-gray-800 marker:text-green-700">
                   {faq.question}
                 </summary>
 
@@ -413,32 +461,32 @@ export default function OMRPage() {
       {/* FINAL CTA */}
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
             NEED LAPTOP REPAIR?
           </p>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
             Laptop Issue? Visit iFlow Systems OMR.
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-gray-600">
-            Get a free diagnosis at our Thoraipakkam workshop or book a free
-            pickup from your home or office.
+            Get a free diagnosis at our Thoraipakkam workshop or check
+            availability for free pickup in your area.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
               href="tel:+917824000011"
-              className="rounded-full bg-blue-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-blue-800"
+              className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
             >
-              📞 078240 00011
+              ðŸ“ž 078240 00011
             </a>
 
             <Link
               href="/book-service"
               className="rounded-full border-2 border-green-600 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
             >
-              🚗 Book Free Pickup
+              ðŸš— Book Free Pickup
             </Link>
           </div>
         </div>
@@ -448,4 +496,3 @@ export default function OMRPage() {
     </main>
   );
 }
-

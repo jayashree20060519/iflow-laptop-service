@@ -20,7 +20,35 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://iflowsystems.co.in/ecr",
   },
+  openGraph: {
+    title: "Laptop Service Center in ECR Chennai | iFlow Systems",
+    description: "Visit iFlow Systems ECR Neelankarai for professional laptop repair, free diagnosis and pickup support.",
+    url: "https://iflowsystems.co.in/ecr",
+    siteName: "iFlow Systems",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/hero-bg.png",
+        width: 1200,
+        height: 630,
+        alt: "Laptop Service Center in ECR Chennai | iFlow Systems",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Laptop Service Center in ECR Chennai | iFlow Systems",
+    description: "Visit iFlow Systems ECR Neelankarai for professional laptop repair, free diagnosis and pickup support.",
+    images: ["/hero-bg.png"],
+  },
 };
+
+const branchAddress =
+  "No. 106, New, 6th East Street, Vaithiyalingam Salai, East Coast Road, Ganesh Nagar, Neelankarai, Chennai, Tamil Nadu 600115";
+
+const mapQuery = encodeURIComponent(branchAddress);
 
 const services = [
   "Laptop Screen Replacement",
@@ -62,8 +90,7 @@ const brands = [
 const faqs = [
   {
     question: "Where is iFlow Systems ECR Branch located?",
-    answer:
-      "Our ECR Branch is located at No.106, New, 6th East Street, Vaithiyalingam Salai, East Coast Road, Ganesh Nagar, Neelankarai, Chennai – 600115.",
+    answer: `Our ECR Branch is located at ${branchAddress}.`,
   },
   {
     question: "Do you provide laptop repair in Neelankarai?",
@@ -108,16 +135,14 @@ export default function ECRPage() {
       <Navbar />
 
       {/* ================= HERO ================= */}
-      <section className="bg-gradient-to-br from-blue-50 via-white to-green-50 px-6 py-20 lg:px-8">
+      <section className="bg-gradient-to-br from-[#EAF4E2] via-white to-[#F1F3F0] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
-
           <div className="max-w-4xl">
-
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
-              IFLOW SYSTEMS · ECR BRANCH · NEELANKARAI
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
+              IFLOW SYSTEMS Â· ECR BRANCH Â· NEELANKARAI
             </p>
 
-            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-[#0B1F3A] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 text-4xl font-extrabold leading-tight text-gray-800 sm:text-5xl lg:text-6xl">
               Laptop Service Center in ECR, Chennai
             </h1>
 
@@ -136,12 +161,11 @@ export default function ECRPage() {
 
             {/* BUTTONS */}
             <div className="mt-8 flex flex-wrap gap-4">
-
               <a
                 href="tel:+917824000011"
-                className="rounded-full bg-blue-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-blue-800"
+                className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
               >
-                📞 Call ECR: 078240 00011
+                ðŸ“ž Call ECR: 078240 00011
               </a>
 
               <a
@@ -150,36 +174,34 @@ export default function ECRPage() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
               >
-                💬 WhatsApp
+                ðŸ’¬ WhatsApp
               </a>
 
               <Link
                 href="/book-service"
-                className="rounded-full border-2 border-blue-700 px-7 py-3.5 text-sm font-bold text-blue-700 transition hover:bg-blue-700 hover:text-white"
+                className="rounded-full border-2 border-green-700 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-700 hover:text-white"
               >
-                🚗 Book Service
+                ðŸš— Book Service
               </Link>
-
             </div>
           </div>
 
           {/* STATS */}
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-
             {[
-              ["🔧", "Expert", "Laptop Repairs"],
-              ["🔍", "FREE", "Diagnosis"],
-              ["💻", "All Major", "Brands"],
-              ["🛡️", "30-Day", "Service Warranty"],
-              ["🚗", "Pickup", "Support"],
+              ["ðŸ”§", "Expert", "Laptop Repairs"],
+              ["ðŸ”", "FREE", "Diagnosis"],
+              ["ðŸ’»", "All Major", "Brands"],
+              ["ðŸ›¡ï¸", "30-Day", "Service Warranty"],
+              ["ðŸš—", "Pickup", "Support"],
             ].map(([icon, value, label]) => (
               <div
                 key={label}
-                className="rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm"
+                className="rounded-2xl border border-gray-200 bg-white p-5 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-md"
               >
                 <div className="text-2xl">{icon}</div>
 
-                <div className="mt-2 text-xl font-extrabold text-[#0B1F3A]">
+                <div className="mt-2 text-xl font-extrabold text-gray-800">
                   {value}
                 </div>
 
@@ -188,7 +210,6 @@ export default function ECRPage() {
                 </div>
               </div>
             ))}
-
           </div>
         </div>
       </section>
@@ -196,14 +217,12 @@ export default function ECRPage() {
       {/* ================= BRANCH INFORMATION ================= */}
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
-
           <div className="mx-auto max-w-3xl text-center">
-
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               ECR BRANCH
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               iFlow Systems Laptop Service Center in Neelankarai
             </h2>
 
@@ -211,27 +230,23 @@ export default function ECRPage() {
               Convenient laptop repair and service for customers in
               Neelankarai, ECR and nearby areas of Chennai.
             </p>
-
           </div>
 
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
-
-            {/* ADDRESS */}
-            <div className="rounded-3xl border border-gray-200 bg-[#F8FBFF] p-8">
-
-              <h3 className="text-2xl font-bold text-[#0B1F3A]">
-                📍 Branch Information
+            {/* ADDRESS AND MAP */}
+            <div className="rounded-3xl border border-gray-200 bg-[#F4F8F0] p-8">
+              <h3 className="text-2xl font-bold text-gray-800">
+                ðŸ“ Branch Information
               </h3>
 
               <div className="mt-6 space-y-6">
-
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Address
                   </p>
 
                   <p className="mt-2 leading-7 text-gray-600">
-                    No.106, New, 6th East Street,
+                    No. 106, New, 6th East Street,
                     <br />
                     Vaithiyalingam Salai,
                     <br />
@@ -239,25 +254,25 @@ export default function ECRPage() {
                     <br />
                     Ganesh Nagar, Neelankarai,
                     <br />
-                    Chennai, Tamil Nadu – 600115
+                    Chennai, Tamil Nadu â€“ 600115
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Phone
                   </p>
 
                   <a
                     href="tel:+917824000011"
-                    className="mt-1 inline-block font-semibold text-blue-700 hover:text-green-600"
+                    className="mt-1 inline-block font-semibold text-green-700 hover:text-green-900"
                   >
                     078240 00011
                   </a>
                 </div>
 
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-wide text-green-600">
+                  <p className="text-sm font-bold uppercase tracking-wide text-green-700">
                     Service Area
                   </p>
 
@@ -266,66 +281,72 @@ export default function ECRPage() {
                     Injambakkam and surrounding Chennai areas.
                   </p>
                 </div>
-
               </div>
 
               <a
-                href="https://www.google.com/maps/search/?api=1&query=iFlow+Systems+Neelankarai+Chennai"
+                href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-7 inline-block rounded-full bg-blue-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+                className="mt-7 inline-block rounded-full bg-green-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-green-800"
               >
-                📍 Get Directions
+                ðŸ“ Get Directions
               </a>
 
+              {/* GOOGLE MAP */}
+              <div className="mt-8 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+                <iframe
+                  title="iFlow Systems ECR Branch Google Map"
+                  src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
+                  width="100%"
+                  height="320"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+
+              <p className="mt-3 text-center text-sm text-gray-500">
+                ðŸ“ Find our iFlow Systems ECR Branch in Neelankarai
+              </p>
             </div>
 
             {/* WHY CHOOSE */}
-            <div className="rounded-3xl border border-green-100 bg-green-50 p-8">
-
-              <h3 className="text-2xl font-bold text-[#0B1F3A]">
+            <div className="rounded-3xl border border-green-100 bg-[#EAF4E2] p-8">
+              <h3 className="text-2xl font-bold text-gray-800">
                 Why Choose iFlow Systems ECR?
               </h3>
 
               <div className="mt-6 space-y-4">
-
                 {[
-                  "🔍 Free laptop diagnosis before repair",
-                  "🔧 Experienced laptop repair technicians",
-                  "💻 Service for major laptop brands",
-                  "🛡️ 30-day service warranty on eligible repairs",
-                  "⚡ Quick support for common laptop issues",
-                  "🔬 Motherboard and hardware repair",
-                  "🚗 Pickup support for nearby areas",
-                  "💰 Repair cost confirmed before work begins",
+                  "ðŸ” Free laptop diagnosis before repair",
+                  "ðŸ”§ Experienced laptop repair technicians",
+                  "ðŸ’» Service for major laptop brands",
+                  "ðŸ›¡ï¸ 30-day service warranty on eligible repairs",
+                  "âš¡ Quick support for common laptop issues",
+                  "ðŸ”¬ Motherboard and hardware repair",
+                  "ðŸš— Pickup support for nearby areas",
+                  "ðŸ’° Repair cost confirmed before work begins",
                 ].map((item) => (
-                  <p
-                    key={item}
-                    className="text-gray-700"
-                  >
+                  <p key={item} className="text-gray-700">
                     {item}
                   </p>
                 ))}
-
               </div>
-
             </div>
-
           </div>
         </div>
       </section>
 
       {/* ================= SERVICES ================= */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
-
           <div className="mx-auto max-w-3xl text-center">
-
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               LAPTOP REPAIR SERVICES
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               Complete Laptop Repair Services in ECR
             </h2>
 
@@ -334,22 +355,19 @@ export default function ECRPage() {
               repair and technical support for common laptop hardware and
               software problems.
             </p>
-
           </div>
 
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-
             {services.map((service, index) => (
               <div
                 key={service}
                 className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-green-500 hover:shadow-lg"
               >
-
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-green-50 font-bold text-green-700">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EAF4E2] font-bold text-green-700">
                   {index + 1}
                 </div>
 
-                <h3 className="mt-5 text-lg font-bold text-[#0B1F3A]">
+                <h3 className="mt-5 text-lg font-bold text-gray-800">
                   {service}
                 </h3>
 
@@ -357,59 +375,50 @@ export default function ECRPage() {
                   Professional diagnosis and repair support from our ECR
                   service center.
                 </p>
-
               </div>
             ))}
-
           </div>
-
         </div>
       </section>
 
       {/* ================= BRANDS ================= */}
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-5xl text-center">
-
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
             BRANDS WE SERVICE
           </p>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
             Laptop Brands We Repair in ECR
           </h2>
 
           <div className="mt-10 flex flex-wrap justify-center gap-4">
-
             {brands.map((brand) => (
               <span
                 key={brand}
-                className="rounded-full border border-gray-200 bg-white px-7 py-3 font-bold text-[#0B1F3A] shadow-sm"
+                className="rounded-full border border-gray-200 bg-white px-7 py-3 font-bold text-gray-800 shadow-sm transition hover:border-green-500 hover:bg-[#F4F8F0]"
               >
                 {brand}
               </span>
             ))}
-
           </div>
 
           <p className="mt-6 text-gray-600">
             We also service other major laptop brands. Contact our ECR branch
             to confirm support for your laptop model.
           </p>
-
         </div>
       </section>
 
       {/* ================= AREAS SERVED ================= */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
-
           <div className="mx-auto max-w-3xl text-center">
-
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               AREAS WE SERVE
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
               Laptop Repair Across ECR and Nearby Areas
             </h2>
 
@@ -417,111 +426,94 @@ export default function ECRPage() {
               iFlow Systems ECR provides laptop repair and service support
               across Neelankarai and surrounding ECR areas of Chennai.
             </p>
-
           </div>
 
           <div className="mx-auto mt-10 flex max-w-5xl flex-wrap justify-center gap-3">
-
             {areas.map((area) => (
               <span
                 key={area}
-                className="rounded-full border border-green-100 bg-white px-5 py-2.5 text-sm font-medium text-gray-700 shadow-sm"
+                className="rounded-full border border-green-100 bg-white px-5 py-2.5 text-sm font-medium text-gray-700 shadow-sm transition hover:border-green-500 hover:bg-[#EAF4E2]"
               >
                 {area}
               </span>
             ))}
-
           </div>
-
         </div>
       </section>
 
       {/* ================= PICKUP CTA ================= */}
       <section className="px-6 py-20 lg:px-8">
-        <div className="mx-auto max-w-5xl rounded-3xl bg-gradient-to-r from-blue-700 to-green-600 px-8 py-12 text-center text-white shadow-xl">
-
+        <div className="mx-auto max-w-5xl rounded-3xl bg-gradient-to-r from-green-700 to-[#80C41C] px-8 py-12 text-center text-white shadow-xl">
           <h2 className="text-3xl font-extrabold sm:text-4xl">
             Don&apos;t Want to Visit Our ECR Branch?
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/90">
+          <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/95">
             Contact iFlow Systems to check pickup support in your area.
             We can arrange laptop collection, diagnosis and repair based on
             service availability.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-
             <Link
               href="/book-service"
-              className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-blue-700 transition hover:bg-gray-100"
+              className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-green-800 transition hover:bg-gray-100"
             >
-              🚗 Book a Service
+              ðŸš— Book a Service
             </Link>
 
             <a
               href="https://wa.me/917824000011"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-700"
+              className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
             >
-              💬 WhatsApp ECR
+              ðŸ’¬ WhatsApp ECR
             </a>
-
           </div>
-
         </div>
       </section>
 
       {/* ================= FAQ ================= */}
-      <section className="bg-[#F8FBFF] px-6 py-20 lg:px-8">
+      <section className="bg-[#F3F5F2] px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-4xl">
-
           <div className="text-center">
-
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
               FAQ
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
-              ECR Laptop Repair – Frequently Asked Questions
+            <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
+              ECR Laptop Repair â€“ Frequently Asked Questions
             </h2>
-
           </div>
 
           <div className="mt-10 space-y-4">
-
             {faqs.map((faq) => (
               <details
                 key={faq.question}
                 className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
               >
-
-                <summary className="cursor-pointer list-none pr-6 text-lg font-bold text-[#0B1F3A]">
+                <summary className="cursor-pointer list-none pr-6 text-lg font-bold text-gray-800">
                   {faq.question}
                 </summary>
 
                 <p className="mt-4 leading-7 text-gray-600">
                   {faq.answer}
                 </p>
-
               </details>
             ))}
-
           </div>
-
         </div>
       </section>
 
       {/* ================= FINAL CTA ================= */}
       <section className="px-6 py-20 lg:px-8">
         <div className="mx-auto max-w-4xl text-center">
-
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-600">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
             NEED LAPTOP REPAIR?
           </p>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#0B1F3A] sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
             Laptop Problem in ECR? iFlow Systems Can Help.
           </h2>
 
@@ -531,23 +523,20 @@ export default function ECRPage() {
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-
             <a
               href="tel:+917824000011"
-              className="rounded-full bg-blue-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-blue-800"
+              className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
             >
-              📞 078240 00011
+              ðŸ“ž 078240 00011
             </a>
 
             <Link
               href="/book-service"
               className="rounded-full border-2 border-green-600 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
             >
-              🚗 Book a Service
+              ðŸš— Book a Service
             </Link>
-
           </div>
-
         </div>
       </section>
 

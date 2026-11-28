@@ -1,4 +1,4 @@
-﻿
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -87,7 +87,7 @@ export default function Brands() {
           <p className="text-sm text-[#858585]">
             Don&apos;t see your brand?
             <span className="ml-1 font-semibold text-[#5F9415]">
-              Contact us â€” we may still be able to help.
+              Contact us — we may still be able to help.
             </span>
           </p>
         </div>

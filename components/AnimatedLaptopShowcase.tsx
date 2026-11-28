@@ -309,7 +309,7 @@ export default function AnimatedLaptopShowcase() {
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#278347] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-green-900/15 transition hover:-translate-y-0.5 hover:bg-[#1F6F3B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#278347] focus-visible:ring-offset-2 sm:px-8"
             >
               Walk-In to Our Centre Today for Free Diagnosis
-              <span aria-hidden="true">â†’</span>
+              <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>

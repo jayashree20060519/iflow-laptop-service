@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import { FormEvent, useState } from "react";
@@ -137,30 +137,30 @@ export default function BookService() {
 
       setBookingReference(reference);
 
-      const whatsappMessage = `ðŸ”” NEW SERVICE BOOKING
-â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”
+      const whatsappMessage = `🔔 NEW SERVICE BOOKING
+━━━━━━━━━━━━━━━━━━━━
 
-ðŸŽ« BOOKING REFERENCE
+🎫 BOOKING REFERENCE
 
 ${reference}
 
-ðŸ‘¤ CUSTOMER DETAILS
+👤 CUSTOMER DETAILS
 
 Name: ${customerName}
 Phone: ${cleanPhone}
 Email: ${email || "Not provided"}
 
-ðŸ’» LAPTOP DETAILS
+💻 LAPTOP DETAILS
 
 Brand: ${laptopBrand}
 Service: ${serviceRequired}
 
-ðŸŒ¿ BRANCH DETAILS
+🌿 BRANCH DETAILS
 
 Selected Branch: ${branch}
 Service Mode: ${selectedServiceMode}
 
-ðŸ“ ADDRESS
+📍 ADDRESS
 
 ${
   selectedServiceMode === "Pickup & Drop"
@@ -168,12 +168,12 @@ ${
     : "Customer will visit the branch"
 }
 
-â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”
+━━━━━━━━━━━━━━━━━━━━
 
 iFLOW SYSTEMS
 New service request from website.
 
-ðŸ“ž +91 78240 00011 / +91 99411 36404`;
+📞 +91 78240 00011 / +91 99411 36404`;
 
       const whatsappUrl = `https://wa.me/917824000011?text=${encodeURIComponent(
         whatsappMessage
@@ -231,7 +231,7 @@ New service request from website.
             href="/track-booking"
             className="inline-flex items-center gap-2 rounded-full border border-[#80C41C] bg-white px-6 py-3 text-sm font-bold text-[#568C15] shadow-sm transition hover:bg-[#F0F8EA]"
           >
-            Track Your Service â†’
+            Track Your Service →
           </Link>
         </div>
       </section>
@@ -252,7 +252,7 @@ New service request from website.
           {submitted ? (
             <div className="rounded-2xl border border-[#CFE5BD] bg-[#F0F8EA] p-8 text-center">
               <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#80C41C] text-3xl text-white shadow-lg">
-                âœ“
+                ✓
               </div>
 
               <h2 className="mt-5 text-2xl font-bold text-[#303B2B]">
@@ -562,7 +562,7 @@ New service request from website.
               <div className="rounded-2xl border border-[#CFE5BD] bg-[#F0F8EA] p-4">
                 <div className="flex items-start gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#80C41C] text-xl text-white">
-                    âœ“
+                    ✓
                   </div>
 
                   <div>
@@ -595,7 +595,7 @@ New service request from website.
                 </p>
 
                 <p className="mt-1 text-[10px] text-gray-400">
-                  iFLOW SYSTEMS â€¢ +91 78240 00011
+                  iFLOW SYSTEMS • +91 78240 00011
                 </p>
               </div>
             </form>

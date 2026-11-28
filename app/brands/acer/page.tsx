@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -6,23 +6,23 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 const series = [
-  { name: "Aspire", description: "Everyday laptops", icon: "ðŸ’»" },
-  { name: "Swift", description: "Thin and lightweight", icon: "âš¡" },
-  { name: "Spin", description: "Convertible laptops", icon: "ðŸ”„" },
-  { name: "TravelMate", description: "Business laptops", icon: "ðŸ’¼" },
-  { name: "Nitro", description: "Gaming laptops", icon: "ðŸŽ®" },
-  { name: "Predator", description: "High-performance gaming", icon: "ðŸ”¥" },
+  { name: "Aspire", description: "Everyday laptops", icon: "💻" },
+  { name: "Swift", description: "Thin and lightweight", icon: "⚡" },
+  { name: "Spin", description: "Convertible laptops", icon: "🔄" },
+  { name: "TravelMate", description: "Business laptops", icon: "💼" },
+  { name: "Nitro", description: "Gaming laptops", icon: "🎮" },
+  { name: "Predator", description: "High-performance gaming", icon: "🔥" },
 ];
 
 const issues = [
-  { name: "Laptop not turning on", icon: "âš¡", detail: "Power and startup problems" },
-  { name: "Screen / Display issue", icon: "ðŸ–¥ï¸", detail: "Cracked, blank or flickering screen" },
-  { name: "Battery not charging", icon: "ðŸ”‹", detail: "Battery and charging problems" },
-  { name: "Keyboard / Touchpad issue", icon: "âŒ¨ï¸", detail: "Keys and touchpad not responding" },
-  { name: "Overheating / Fan noise", icon: "ðŸ”¥", detail: "Heating and cooling problems" },
-  { name: "Slow performance", icon: "ðŸš€", detail: "Slow startup and system performance" },
-  { name: "Motherboard issue", icon: "ðŸ§©", detail: "Hardware and board-level problems" },
-  { name: "Software related issues", icon: "ðŸ› ï¸", detail: "Operating system and software support" },
+  { name: "Laptop not turning on", icon: "⚡", detail: "Power and startup problems" },
+  { name: "Screen / Display issue", icon: "🖥️", detail: "Cracked, blank or flickering screen" },
+  { name: "Battery not charging", icon: "🔋", detail: "Battery and charging problems" },
+  { name: "Keyboard / Touchpad issue", icon: "⌨️", detail: "Keys and touchpad not responding" },
+  { name: "Overheating / Fan noise", icon: "🔥", detail: "Heating and cooling problems" },
+  { name: "Slow performance", icon: "🚀", detail: "Slow startup and system performance" },
+  { name: "Motherboard issue", icon: "🧩", detail: "Hardware and board-level problems" },
+  { name: "Software related issues", icon: "🛠️", detail: "Operating system and software support" },
 ];
 
 const popularModels = [
@@ -159,7 +159,7 @@ export default function AcerServicePage() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#D5EAA3] bg-white px-4 py-2 text-xs font-bold text-[#689E13] shadow-sm">
               <span className="h-2.5 w-2.5 rounded-full bg-[#7BB31A]" />
-              Acer Laptop Service Â· Chennai
+              Acer Laptop Service · Chennai
             </div>
 
             <h1 className="mt-6 text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">
@@ -177,7 +177,7 @@ export default function AcerServicePage() {
                 href={bookingUrl}
                 className="inline-flex items-center rounded-full bg-[#7BB31A] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#7BB31A]/30 transition hover:-translate-y-0.5 hover:bg-[#689E13]"
               >
-                Book a Service <span className="ml-2">â†’</span>
+                Book a Service <span className="ml-2">→</span>
               </a>
 
               <a
@@ -189,9 +189,9 @@ export default function AcerServicePage() {
             </div>
 
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-[#689E13]">
-              <span>âœ“ Skilled Technicians</span>
-              <span>âœ“ Diagnosis Support</span>
-              <span>âœ“ Multiple Acer Models</span>
+              <span>✓ Skilled Technicians</span>
+              <span>✓ Diagnosis Support</span>
+              <span>✓ Multiple Acer Models</span>
             </div>
           </div>
 
@@ -288,7 +288,7 @@ export default function AcerServicePage() {
                   onClick={() => findModel()}
                   className="shrink-0 rounded-full bg-[#7BB31A] px-8 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#689E13]"
                 >
-                  Find Model â†’
+                  Find Model →
                 </button>
               </div>
 
@@ -300,7 +300,7 @@ export default function AcerServicePage() {
                   onClick={() => setShowPopularModels(!showPopularModels)}
                   className="rounded-full border border-[#D5EAA3] bg-white px-4 py-1.5 text-[#689E13] shadow-sm hover:bg-[#F0F9E8]"
                 >
-                  ðŸ” Browse Popular Models
+                  🔍 Browse Popular Models
                 </button>
 
                 <button
@@ -397,7 +397,7 @@ export default function AcerServicePage() {
                     href={getBookingUrl()}
                     className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#7BB31A] px-6 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#689E13]"
                   >
-                    Book Service â†’
+                    Book Service →
                   </a>
 
                   <p className="mt-2 text-center text-[11px] text-[#888888]">
@@ -653,7 +653,7 @@ export default function AcerServicePage() {
               >
                 <span>{faq.question}</span>
                 <span className="text-lg text-[#7BB31A]">
-                  {openFaq === i ? "âˆ’" : "+"}
+                  {openFaq === i ? "−" : "+"}
                 </span>
               </button>
 
@@ -683,7 +683,7 @@ export default function AcerServicePage() {
             href={bookingUrl}
             className="mt-6 inline-block rounded-full bg-white px-8 py-3.5 text-sm font-bold text-[#171717] lg:mt-0"
           >
-            Book a Service â†’
+            Book a Service →
           </a>
         </div>
       </section>

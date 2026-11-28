@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import Link from "next/link";
@@ -111,7 +111,7 @@ Website contact enquiry.`;
               {/* OMR */}
               <div className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-xl">
-                  ðŸ“
+                  📍
                 </div>
 
                 <div>
@@ -135,7 +135,7 @@ Website contact enquiry.`;
                     rel="noopener noreferrer"
                     className="mt-2 inline-block text-xs font-semibold text-green-700 transition hover:text-green-900"
                   >
-                    View on Google Maps â†’
+                    View on Google Maps →
                   </a>
                 </div>
               </div>
@@ -143,7 +143,7 @@ Website contact enquiry.`;
               {/* ECR */}
               <div className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-xl">
-                  ðŸ“
+                  📍
                 </div>
 
                 <div>
@@ -169,7 +169,7 @@ Website contact enquiry.`;
                     rel="noopener noreferrer"
                     className="mt-2 inline-block text-xs font-semibold text-green-700 transition hover:text-green-900"
                   >
-                    View on Google Maps â†’
+                    View on Google Maps →
                   </a>
                 </div>
               </div>
@@ -177,7 +177,7 @@ Website contact enquiry.`;
               {/* Phone */}
               <div className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-xl">
-                  ðŸ“ž
+                  📞
                 </div>
 
                 <div>
@@ -203,7 +203,7 @@ Website contact enquiry.`;
               {/* WhatsApp */}
               <div className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-xl">
-                  ðŸ’¬
+                  💬
                 </div>
 
                 <div>
@@ -233,7 +233,7 @@ Website contact enquiry.`;
               {/* Working Hours */}
               <div className="flex gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-xl">
-                  ðŸ•
+                  🕐
                 </div>
 
                 <div>

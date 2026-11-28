@@ -1,48 +1,48 @@
-﻿const services = [
+const services = [
   {
-    icon: "ðŸ–¥ï¸",
+    icon: "🖥️",
     title: "Screen Replacement",
     description:
       "Laptop screen replacement for cracked, damaged, dim, flickering, blank, touch and non-touch displays across all major brands.",
   },
   {
-    icon: "ðŸ”‹",
+    icon: "🔋",
     title: "Battery Replacement",
     description:
       "Battery inspection and replacement for major laptop brands. Battery health is tested after fitting to ensure reliable performance.",
   },
   {
-    icon: "ðŸ”¬",
+    icon: "🔬",
     title: "Chip-Level Motherboard Repair",
     description:
       "Component-level diagnosis and repair for no power, charging failure, random shutdowns and other motherboard-related issues.",
   },
   {
-    icon: "âŒ¨ï¸",
+    icon: "⌨️",
     title: "Keyboard & Touchpad",
     description:
       "Keyboard and touchpad replacement for all major laptop brands, including support for liquid-damaged keyboards.",
   },
   {
-    icon: "ðŸ’¾",
+    icon: "💾",
     title: "Data Recovery",
     description:
       "Professional data recovery support for failed HDDs, SSD failures, deleted files and corrupted operating systems.",
   },
   {
-    icon: "â„ï¸",
+    icon: "❄️",
     title: "Overheating & Cleaning",
     description:
       "Deep laptop cleaning, fan cleaning, thermal paste replacement and heat-sink servicing to help reduce overheating.",
   },
   {
-    icon: "ðŸ’»",
+    icon: "💻",
     title: "OS & Software Support",
     description:
       "Windows 10/11 installation, virus removal, driver updates, software troubleshooting and laptop performance optimisation.",
   },
   {
-    icon: "ðŸ”©",
+    icon: "🔩",
     title: "Hinge & Body Repair",
     description:
       "Laptop hinge and body repair for major brands, helping prevent further damage to the screen and laptop frame.",
@@ -69,7 +69,7 @@ export default function Services() {
 
           <p className="mt-4 leading-7 text-gray-600">
             All repairs are done at our workshop with genuine parts and a
-            30-day service warranty. Free diagnosis on every laptop â€”
+            30-day service warranty. Free diagnosis on every laptop —
             exact cost confirmed before we begin.
           </p>
         </div>
@@ -99,7 +99,7 @@ export default function Services() {
               {/* Service Available */}
               <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-green-600">
                 <span className="flex h-5 w-5 items-center justify-center rounded-full bg-green-100 text-xs">
-                  âœ“
+                  ✓
                 </span>
                 Service Available
               </div>

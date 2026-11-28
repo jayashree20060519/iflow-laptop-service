@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import Link from "next/link";
@@ -7,14 +7,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 const devices = [
-  { icon: "ðŸ’½", title: "Laptop HDD", description: "Hard drive data recovery assessment." },
-  { icon: "âš¡", title: "Laptop SSD", description: "SSD detection and data access issues." },
-  { icon: "ðŸ—„ï¸Â", title: "External HDD", description: "External hard drive errors and inaccessible files." },
-  { icon: "ðŸ’¿", title: "External SSD", description: "External SSD data recovery assessment." },
-  { icon: "ðŸ”Œ", title: "Pen Drive", description: "USB drive errors and inaccessible files." },
-  { icon: "ðŸ’¾", title: "Memory Card", description: "SD and microSD card data recovery assessment." },
-  { icon: "ðŸ–¥ï¸Â", title: "Desktop HDD / SSD", description: "Desktop storage device assessment." },
-  { icon: "ðŸ—‚ï¸Â", title: "RAID / NAS", description: "Contact us with your system details before making changes." },
+  { icon: "💽", title: "Laptop HDD", description: "Hard drive data recovery assessment." },
+  { icon: "⚡", title: "Laptop SSD", description: "SSD detection and data access issues." },
+  { icon: "🗄️", title: "External HDD", description: "External hard drive errors and inaccessible files." },
+  { icon: "💿", title: "External SSD", description: "External SSD data recovery assessment." },
+  { icon: "🔌", title: "Pen Drive", description: "USB drive errors and inaccessible files." },
+  { icon: "💾", title: "Memory Card", description: "SD and microSD card data recovery assessment." },
+  { icon: "🖥️", title: "Desktop HDD / SSD", description: "Desktop storage device assessment." },
+  { icon: "🗂️", title: "RAID / NAS", description: "Contact us with your system details before making changes." },
 ];
 
 const problems = [
@@ -157,7 +157,7 @@ export default function DataRecoveryPage() {
           <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
             <div>
               <span className="mb-5 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#619b20] shadow-sm">
-                iFLOW SYSTEMS Â· DATA RECOVERY
+                iFLOW SYSTEMS · DATA RECOVERY
               </span>
 
               <h1 className="text-4xl font-bold leading-tight tracking-tight text-[#203c27] md:text-6xl">
@@ -195,22 +195,22 @@ export default function DataRecoveryPage() {
               <div className="rounded-3xl bg-white p-8 shadow-xl shadow-green-900/10">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="rounded-2xl bg-[#f1f8e9] p-6 text-center">
-                    <span className="text-4xl">ðŸ’½</span>
+                    <span className="text-4xl">💽</span>
                     <h3 className="mt-3 font-bold text-[#315b28]">HDD</h3>
                     <p className="mt-1 text-sm text-gray-500">Storage assessment</p>
                   </div>
                   <div className="rounded-2xl bg-[#f1f8e9] p-6 text-center">
-                    <span className="text-4xl">âš¡</span>
+                    <span className="text-4xl">⚡</span>
                     <h3 className="mt-3 font-bold text-[#315b28]">SSD</h3>
                     <p className="mt-1 text-sm text-gray-500">Storage assessment</p>
                   </div>
                   <div className="rounded-2xl bg-[#f1f8e9] p-6 text-center">
-                    <span className="text-4xl">ðŸ”Œ</span>
+                    <span className="text-4xl">🔌</span>
                     <h3 className="mt-3 font-bold text-[#315b28]">USB Drives</h3>
                     <p className="mt-1 text-sm text-gray-500">Data access issues</p>
                   </div>
                   <div className="rounded-2xl bg-[#f1f8e9] p-6 text-center">
-                    <span className="text-4xl">ðŸ’¾</span>
+                    <span className="text-4xl">💾</span>
                     <h3 className="mt-3 font-bold text-[#315b28]">Memory Cards</h3>
                     <p className="mt-1 text-sm text-gray-500">File recovery assessment</p>
                   </div>
@@ -309,7 +309,7 @@ export default function DataRecoveryPage() {
                   key={problem}
                   className="flex items-start gap-3 rounded-xl bg-[#f5f9f1] p-4"
                 >
-                  <span className="font-bold text-[#80c41c]">âœ“</span>
+                  <span className="font-bold text-[#80c41c]">✓</span>
                   <p className="text-sm leading-6 text-gray-700">{problem}</p>
                 </div>
               ))}
@@ -366,10 +366,10 @@ export default function DataRecoveryPage() {
 
             <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
               {[
-                ["ðŸ¢", "Own Lab Facilities", "Data recovery work is handled through our own lab facilities at both branches."],
-                ["ðŸ”Â", "Inspection First", "Devices are assessed before deciding on possible recovery work."],
-                ["ðŸ’¾", "Multiple Storage Types", "We assess HDDs, SSDs, external drives, pen drives and memory cards."],
-                ["ðŸ¤Â", "Clear Communication", "Recovery possibilities depend on the device condition and technical assessment."],
+                ["🏢", "Own Lab Facilities", "Data recovery work is handled through our own lab facilities at both branches."],
+                ["🔍", "Inspection First", "Devices are assessed before deciding on possible recovery work."],
+                ["💾", "Multiple Storage Types", "We assess HDDs, SSDs, external drives, pen drives and memory cards."],
+                ["🤝", "Clear Communication", "Recovery possibilities depend on the device condition and technical assessment."],
               ].map(([icon, title, description]) => (
                 <div key={title} className="rounded-2xl bg-[#f5f9f1] p-7">
                   <span className="text-4xl">{icon}</span>
@@ -417,7 +417,7 @@ export default function DataRecoveryPage() {
                   href="/ecr/data-recovery"
                   className="mt-7 inline-flex rounded-lg bg-[#80c41c] px-6 py-3 font-semibold text-white transition hover:bg-[#69a817]"
                 >
-                  Explore ECR Data Recovery â†’
+                  Explore ECR Data Recovery →
                 </Link>
               </div>
 
@@ -437,7 +437,7 @@ export default function DataRecoveryPage() {
                   href="/omr/data-recovery"
                   className="mt-7 inline-flex rounded-lg bg-[#80c41c] px-6 py-3 font-semibold text-white transition hover:bg-[#69a817]"
                 >
-                  Explore OMR Data Recovery â†’
+                  Explore OMR Data Recovery →
                 </Link>
               </div>
             </div>
@@ -498,10 +498,10 @@ export default function DataRecoveryPage() {
                   Important: Protect Your Data
                 </h3>
                 <ul className="mt-4 space-y-3 text-sm leading-6 text-gray-600">
-                  <li>â€¢ Avoid formatting the affected storage device.</li>
-                  <li>â€¢ Avoid saving new files to the device.</li>
-                  <li>â€¢ Avoid reinstalling the operating system on the affected drive.</li>
-                  <li>â€¢ Continued use may overwrite data that could otherwise be recoverable.</li>
+                  <li>• Avoid formatting the affected storage device.</li>
+                  <li>• Avoid saving new files to the device.</li>
+                  <li>• Avoid reinstalling the operating system on the affected drive.</li>
+                  <li>• Continued use may overwrite data that could otherwise be recoverable.</li>
                 </ul>
               </div>
 

@@ -1,28 +1,28 @@
-﻿const steps = [
+const steps = [
   {
     number: "01",
-    icon: "ðŸ”",
+    icon: "🔍",
     title: "Choose Your Issue",
     description:
       "Tell us about your laptop problem and choose the service you need.",
   },
   {
     number: "02",
-    icon: "ðŸ“…",
+    icon: "📅",
     title: "Book a Service",
     description:
       "Send your service request and choose a convenient time for your service.",
   },
   {
     number: "03",
-    icon: "ðŸ› ï¸",
+    icon: "🛠️",
     title: "Expert Diagnosis",
     description:
       "Our technician checks your laptop and identifies the exact problem.",
   },
   {
     number: "04",
-    icon: "âœ…",
+    icon: "✅",
     title: "Get It Repaired",
     description:
       "Once approved, we complete the repair and get your laptop ready.",

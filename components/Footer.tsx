@@ -1,4 +1,4 @@
-﻿
+
 import Image from "next/image";
 import Link from "next/link";
 
@@ -58,7 +58,7 @@ export default function Footer() {
                 aria-label="Contact iFlow Systems on WhatsApp"
                 className="inline-flex items-center gap-2 rounded-full border border-[#A5D66A]/30 bg-[#80C41C] px-6 py-3 text-sm font-bold text-[#1F3025] shadow-lg shadow-[#80C41C]/10 transition duration-300 hover:-translate-y-1 hover:bg-[#A5D66A] hover:shadow-xl hover:shadow-[#80C41C]/20"
               >
-                ðŸ’¬ WhatsApp Us
+                💬 WhatsApp Us
               </a>
 <a
                 href="https://wa.me/919941136404"
@@ -67,7 +67,7 @@ export default function Footer() {
                 aria-label="Contact iFlow Systems on WhatsApp"
                 className="inline-flex items-center gap-2 rounded-full border border-[#A5D66A]/30 bg-[#80C41C] px-6 py-3 text-sm font-bold text-[#1F3025] shadow-lg shadow-[#80C41C]/10 transition duration-300 hover:-translate-y-1 hover:bg-[#A5D66A] hover:shadow-xl hover:shadow-[#80C41C]/20"
               >
-                ðŸ’¬ WhatsApp Us
+                💬 WhatsApp Us
               </a>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Footer() {
 
               {/* Location */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">ðŸ“</span>
+                <span className="text-lg text-[#A5D66A]">📍</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -133,9 +133,9 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-2 text-sm leading-6 text-[#C3CEC0]">
-                    OMR â€“ Thoraipakkam
+                    OMR – Thoraipakkam
                     <br />
-                    ECR â€“ Neelankarai
+                    ECR – Neelankarai
                     <br />
                     Chennai, Tamil Nadu
                   </p>
@@ -144,7 +144,7 @@ export default function Footer() {
 
               {/* Phone */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">ðŸ“ž</span>
+                <span className="text-lg text-[#A5D66A]">📞</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -168,7 +168,7 @@ export default function Footer() {
 
               {/* WhatsApp */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">ðŸ’¬</span>
+                <span className="text-lg text-[#A5D66A]">💬</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -202,7 +202,7 @@ export default function Footer() {
                 href="/book-service"
                 className="inline-flex items-center justify-center rounded-full border border-[#A5D66A]/40 bg-gradient-to-r from-[#80C41C] to-[#A5D66A] px-7 py-3.5 text-sm font-extrabold text-[#1F3025] shadow-lg shadow-[#80C41C]/15 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#80C41C]/25"
               >
-                Book a Service <span className="ml-2">â†’</span>
+                Book a Service <span className="ml-2">→</span>
               </Link>
             </div>
           </div>
@@ -215,7 +215,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-center sm:flex-row sm:text-left lg:px-8">
 
           <p className="text-xs text-[#AEBBAA]">
-            Â© {new Date().getFullYear()} iFlow Systems. All rights reserved.
+            © {new Date().getFullYear()} iFlow Systems. All rights reserved.
           </p>
 
           <p className="text-xs text-[#AEBBAA]">

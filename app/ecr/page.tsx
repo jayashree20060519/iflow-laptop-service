@@ -1,4 +1,4 @@
-﻿
+
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -139,7 +139,7 @@ export default function ECRPage() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-4xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
-              IFLOW SYSTEMS Ã‚Â· ECR BRANCH Ã‚Â· NEELANKARAI
+              IFLOW SYSTEMS · ECR BRANCH · NEELANKARAI
             </p>
 
             <h1 className="mt-4 text-4xl font-extrabold leading-tight text-gray-800 sm:text-5xl lg:text-6xl">
@@ -165,13 +165,13 @@ export default function ECRPage() {
                 href="tel:+917824000011"
                 className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
               >
-                Ã°Å¸â€œÅ¾ Call ECR: 078240 00011
+                📞 Call ECR: 078240 00011
               </a>
 <a
                 href="tel:+919941136404"
                 className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
               >
-                Ã°Å¸â€œÅ¾ Call ECR: 099411 36404
+                📞 Call ECR: 099411 36404
               </a>
 
               <a
@@ -180,7 +180,7 @@ export default function ECRPage() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
               >
-                Ã°Å¸â€™Â¬ WhatsApp
+                💬 WhatsApp
               </a>
 <a
                 href="https://wa.me/919941136404"
@@ -188,14 +188,14 @@ export default function ECRPage() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
               >
-                Ã°Å¸â€™Â¬ WhatsApp
+                💬 WhatsApp
               </a>
 
               <Link
                 href="/book-service"
                 className="rounded-full border-2 border-green-700 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-700 hover:text-white"
               >
-                Ã°Å¸Å¡â€” Book Service
+                🚗 Book Service
               </Link>
             </div>
           </div>
@@ -203,11 +203,11 @@ export default function ECRPage() {
           {/* STATS */}
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
-              ["Ã°Å¸â€Â§", "Expert", "Laptop Repairs"],
-              ["Ã°Å¸â€Â", "FREE", "Diagnosis"],
-              ["Ã°Å¸â€™Â»", "All Major", "Brands"],
-              ["Ã°Å¸â€ºÂ¡Ã¯Â¸Â", "30-Day", "Service Warranty"],
-              ["Ã°Å¸Å¡â€”", "Pickup", "Support"],
+              ["🔧", "Expert", "Laptop Repairs"],
+              ["🔍", "FREE", "Diagnosis"],
+              ["💻", "All Major", "Brands"],
+              ["🛡️", "30-Day", "Service Warranty"],
+              ["🚗", "Pickup", "Support"],
             ].map(([icon, value, label]) => (
               <div
                 key={label}
@@ -250,7 +250,7 @@ export default function ECRPage() {
             {/* ADDRESS AND MAP */}
             <div className="rounded-3xl border border-gray-200 bg-[#F4F8F0] p-8">
               <h3 className="text-2xl font-bold text-gray-800">
-                Ã°Å¸â€œÂ Branch Information
+                📍 Branch Information
               </h3>
 
               <div className="mt-6 space-y-6">
@@ -268,7 +268,7 @@ export default function ECRPage() {
                     <br />
                     Ganesh Nagar, Neelankarai,
                     <br />
-                    Chennai, Tamil Nadu Ã¢â‚¬â€œ 600115
+                    Chennai, Tamil Nadu – 600115
                   </p>
                 </div>
 
@@ -309,7 +309,7 @@ export default function ECRPage() {
                 rel="noopener noreferrer"
                 className="mt-7 inline-block rounded-full bg-green-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-green-800"
               >
-                Ã°Å¸â€œÂ Get Directions
+                📍 Get Directions
               </a>
 
               {/* GOOGLE MAP */}
@@ -327,7 +327,7 @@ export default function ECRPage() {
               </div>
 
               <p className="mt-3 text-center text-sm text-gray-500">
-                Ã°Å¸â€œÂ Find our iFlow Systems ECR Branch in Neelankarai
+                📍 Find our iFlow Systems ECR Branch in Neelankarai
               </p>
             </div>
 
@@ -339,14 +339,14 @@ export default function ECRPage() {
 
               <div className="mt-6 space-y-4">
                 {[
-                  "Ã°Å¸â€Â Free laptop diagnosis before repair",
-                  "Ã°Å¸â€Â§ Experienced laptop repair technicians",
-                  "Ã°Å¸â€™Â» Service for major laptop brands",
-                  "Ã°Å¸â€ºÂ¡Ã¯Â¸Â 30-day service warranty on eligible repairs",
-                  "Ã¢Å¡Â¡ Quick support for common laptop issues",
-                  "Ã°Å¸â€Â¬ Motherboard and hardware repair",
-                  "Ã°Å¸Å¡â€” Pickup support for nearby areas",
-                  "Ã°Å¸â€™Â° Repair cost confirmed before work begins",
+                  "🔍 Free laptop diagnosis before repair",
+                  "🔧 Experienced laptop repair technicians",
+                  "💻 Service for major laptop brands",
+                  "🛡️ 30-day service warranty on eligible repairs",
+                  "⚡ Quick support for common laptop issues",
+                  "🔬 Motherboard and hardware repair",
+                  "🚗 Pickup support for nearby areas",
+                  "💰 Repair cost confirmed before work begins",
                 ].map((item) => (
                   <p key={item} className="text-gray-700">
                     {item}
@@ -479,7 +479,7 @@ export default function ECRPage() {
               href="/book-service"
               className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-green-800 transition hover:bg-gray-100"
             >
-              Ã°Å¸Å¡â€” Book a Service
+              🚗 Book a Service
             </Link>
 
             <a
@@ -488,7 +488,7 @@ export default function ECRPage() {
               rel="noopener noreferrer"
               className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
             >
-              Ã°Å¸â€™Â¬ WhatsApp ECR
+              💬 WhatsApp ECR
             </a>
 <a
               href="https://wa.me/919941136404"
@@ -496,7 +496,7 @@ export default function ECRPage() {
               rel="noopener noreferrer"
               className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
             >
-              Ã°Å¸â€™Â¬ WhatsApp ECR
+              💬 WhatsApp ECR
             </a>
           </div>
         </div>
@@ -511,7 +511,7 @@ export default function ECRPage() {
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
-              ECR Laptop Repair Ã¢â‚¬â€œ Frequently Asked Questions
+              ECR Laptop Repair – Frequently Asked Questions
             </h2>
           </div>
 
@@ -555,20 +555,20 @@ export default function ECRPage() {
               href="tel:+917824000011"
               className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
             >
-              Ã°Å¸â€œÅ¾ 078240 00011
+              📞 078240 00011
             </a>
 <a
               href="tel:+919941136404"
               className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
             >
-              Ã°Å¸â€œÅ¾ 099411 36404
+              📞 099411 36404
             </a>
 
             <Link
               href="/book-service"
               className="rounded-full border-2 border-green-600 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
             >
-              Ã°Å¸Å¡â€” Book a Service
+              🚗 Book a Service
             </Link>
           </div>
         </div>

@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import Image from "next/image";
@@ -37,21 +37,21 @@ export default function About() {
     setShowConfetti(false);
 
     if (rating === 0) {
-      setMessage("â­ Please select a star rating before submitting.");
+      setMessage("⭐ Please select a star rating before submitting.");
       return;
     }
 
     if (!name.trim() || !review.trim()) {
-      setMessage("ðŸ’š Please enter your name and review.");
+      setMessage("💚 Please enter your name and review.");
       return;
     }
 
     const responses: Record<number, string> = {
-      1: "ðŸ¥º We're sorry! Your feedback matters to us. We'll work harder to make things better. ðŸ’š",
-      2: "ðŸŒ± Thank you for your feedback! We'll keep growing and improving to serve you better. âœ¨",
-      3: "ðŸ˜Š Thank you for sharing your experience! We hope to make your next visit even better. ðŸ’š",
-      4: "ðŸ’š Thank you for choosing iFLOW Systems! We're happy you had a good experience. Keep visiting us! ðŸ¥°",
-      5: "ðŸŽ‰ You made our day! Thank you for trusting iFLOW Systems. We're delighted to give you our best. You're amazing! ðŸ’–",
+      1: "🥺 We're sorry! Your feedback matters to us. We'll work harder to make things better. 💚",
+      2: "🌱 Thank you for your feedback! We'll keep growing and improving to serve you better. ✨",
+      3: "😊 Thank you for sharing your experience! We hope to make your next visit even better. 💚",
+      4: "💚 Thank you for choosing iFLOW Systems! We're happy you had a good experience. Keep visiting us! 🥰",
+      5: "🎉 You made our day! Thank you for trusting iFLOW Systems. We're delighted to give you our best. You're amazing! 💖",
     };
 
     try {
@@ -115,7 +115,7 @@ export default function About() {
           ))}
 
           <div className="absolute left-1/2 top-20 -translate-x-1/2 animate-bounce whitespace-nowrap text-4xl sm:text-5xl">
-            ðŸŽ‰ ðŸŽŠ ðŸ¥³
+            🎉 🎊 🥳
           </div>
         </div>
       )}
@@ -172,7 +172,7 @@ export default function About() {
               ].map((point) => (
                 <div key={point} className="flex items-center gap-3">
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-green-100 font-bold text-green-700">
-                    âœ“
+                    ✓
                   </span>
 
                   <span className="font-semibold text-gray-800">
@@ -206,12 +206,12 @@ export default function About() {
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
-              Customer Reviews ðŸ’š
+              Customer Reviews 💚
             </h2>
 
             <p className="mt-4 leading-7 text-gray-600">
               Your experience matters to us. Share your feedback and help us
-              serve you better. âœ¨
+              serve you better. ✨
             </p>
           </div>
 
@@ -220,12 +220,12 @@ export default function About() {
 
             <div className="text-center">
               <h3 className="text-2xl font-bold text-gray-800">
-                Write a Review âœï¸
+                Write a Review ✍️
               </h3>
 
               <p className="mt-2 text-sm text-gray-500">
                 We would love to hear about your experience with iFLOW Systems.
-                ðŸ¥°
+                🥰
               </p>
             </div>
 
@@ -234,7 +234,7 @@ export default function About() {
               {/* Star Rating */}
               <div>
                 <label className="block text-sm font-semibold text-gray-800">
-                  Rate Your Experience â­
+                  Rate Your Experience ⭐
                 </label>
 
                 <div className="mt-3 flex items-center gap-2">
@@ -258,7 +258,7 @@ export default function About() {
                             : "text-gray-300"
                         }
                       >
-                        â˜…
+                        ★
                       </span>
                     </button>
                   ))}
@@ -320,7 +320,7 @@ export default function About() {
                 type="submit"
                 className="w-full rounded-full bg-green-600 px-8 py-4 text-sm font-bold text-white shadow-md transition hover:bg-green-700"
               >
-                Submit Review ðŸ’š
+                Submit Review 💚
               </button>
 
               {/* Personalised Response */}
@@ -332,8 +332,8 @@ export default function About() {
                 >
                   <p className="mb-2 font-bold text-green-800">
                     {rating > 0 && rating <= 5 && name.trim() && review.trim()
-                      ? `Thank you, ${name.trim()}! ðŸ¥°`
-                      : "Just a little reminder ðŸ’š"}
+                      ? `Thank you, ${name.trim()}! 🥰`
+                      : "Just a little reminder 💚"}
                   </p>
 
                   <p className="text-sm leading-6 text-green-800">

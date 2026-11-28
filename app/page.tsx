@@ -385,7 +385,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* EXISTING ANIMATED LAPTOP SHOWCASE Ã¢â‚¬â€ PRESERVED */}
+      {/* EXISTING ANIMATED LAPTOP SHOWCASE — PRESERVED */}
       <AnimatedLaptopShowcase />
 
       {/* OMR AND ECR LOCATIONS */}

@@ -1,4 +1,4 @@
-﻿
+
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -150,7 +150,7 @@ export default function OMRDataRecoveryPage() {
           <div className="mx-auto max-w-7xl">
             <div className="max-w-3xl">
               <p className="mb-4 inline-flex rounded-full border border-green-200 bg-white px-4 py-2 text-sm font-semibold text-green-700">
-                iFLOW Systems Ã‚Â· OMR Chennai
+                iFLOW Systems · OMR Chennai
               </p>
 
               <h1 className="text-4xl font-bold leading-tight text-gray-900 md:text-6xl">
@@ -205,7 +205,7 @@ export default function OMRDataRecoveryPage() {
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="mb-3 font-semibold uppercase tracking-wider text-green-600">
-                Data Recovery Ã¢â‚¬â€œ OMR
+                Data Recovery – OMR
               </p>
 
               <h2 className="text-3xl font-bold text-gray-900 md:text-4xl">
@@ -243,7 +243,7 @@ export default function OMRDataRecoveryPage() {
                     key={device}
                     className="rounded-xl border border-green-100 bg-white p-4 text-sm font-medium text-gray-700"
                   >
-                    <span className="mr-2 text-green-600">Ã¢Å“â€œ</span>
+                    <span className="mr-2 text-green-600">✓</span>
                     {device}
                   </div>
                 ))}
@@ -276,7 +276,7 @@ export default function OMRDataRecoveryPage() {
                   key={issue}
                   className="flex items-start gap-3 rounded-xl border border-gray-100 bg-white p-5 shadow-sm"
                 >
-                  <span className="text-xl text-green-600">Ã¢Å“â€œ</span>
+                  <span className="text-xl text-green-600">✓</span>
                   <p className="font-medium text-gray-700">{issue}</p>
                 </div>
               ))}
@@ -365,7 +365,7 @@ export default function OMRDataRecoveryPage() {
               </p>
 
               <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-                Our OMR Branch Ã¢â‚¬â€œ Thoraipakkam
+                Our OMR Branch – Thoraipakkam
               </h2>
 
               <p className="mt-5 max-w-3xl leading-8 text-gray-300">
@@ -409,7 +409,7 @@ export default function OMRDataRecoveryPage() {
               </p>
 
               <h2 className="text-3xl font-bold text-gray-900 md:text-4xl">
-                Data Recovery Ã¢â‚¬â€œ Frequently Asked Questions
+                Data Recovery – Frequently Asked Questions
               </h2>
             </div>
 

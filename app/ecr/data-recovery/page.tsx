@@ -1,4 +1,4 @@
-
+﻿
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -145,7 +145,7 @@ export default function ECRDataRecoveryPage() {
           <div className="mx-auto max-w-7xl">
             <div className="max-w-3xl">
               <p className="mb-4 inline-flex rounded-full border border-green-200 bg-white px-4 py-2 text-sm font-semibold text-green-700">
-                iFLOW Systems Â· ECR Chennai
+                iFLOW Systems Ã‚Â· ECR Chennai
               </p>
 
               <h1 className="text-4xl font-bold leading-tight text-gray-900 md:text-6xl">
@@ -167,9 +167,23 @@ export default function ECRDataRecoveryPage() {
                 >
                   Call ECR Branch
                 </a>
+<a
+                  href="tel:+919941136404"
+                  className="rounded-lg bg-green-600 px-7 py-3.5 font-semibold text-white transition hover:bg-green-700"
+                >
+                  Call ECR Branch
+                </a>
 
                 <a
                   href="https://wa.me/917824000011"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-lg border border-green-600 bg-white px-7 py-3.5 font-semibold text-green-700 transition hover:bg-green-50"
+                >
+                  WhatsApp Us
+                </a>
+<a
+                  href="https://wa.me/919941136404"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-lg border border-green-600 bg-white px-7 py-3.5 font-semibold text-green-700 transition hover:bg-green-50"
@@ -186,7 +200,7 @@ export default function ECRDataRecoveryPage() {
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="mb-3 font-semibold uppercase tracking-wider text-green-600">
-                Data Recovery â€“ ECR
+                Data Recovery Ã¢â‚¬â€œ ECR
               </p>
 
               <h2 className="text-3xl font-bold text-gray-900 md:text-4xl">
@@ -223,7 +237,7 @@ export default function ECRDataRecoveryPage() {
                     key={device}
                     className="rounded-xl border border-green-100 bg-white p-4 text-sm font-medium text-gray-700"
                   >
-                    <span className="mr-2 text-green-600">âœ“</span>
+                    <span className="mr-2 text-green-600">Ã¢Å“â€œ</span>
                     {device}
                   </div>
                 ))}
@@ -256,7 +270,7 @@ export default function ECRDataRecoveryPage() {
                   key={issue}
                   className="flex items-start gap-3 rounded-xl border border-gray-100 bg-white p-5 shadow-sm"
                 >
-                  <span className="text-xl text-green-600">âœ“</span>
+                  <span className="text-xl text-green-600">Ã¢Å“â€œ</span>
                   <p className="font-medium text-gray-700">{issue}</p>
                 </div>
               ))}
@@ -345,7 +359,7 @@ export default function ECRDataRecoveryPage() {
               </p>
 
               <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-                Our ECR Branch â€“ Neelankarai
+                Our ECR Branch Ã¢â‚¬â€œ Neelankarai
               </h2>
 
               <p className="mt-5 max-w-3xl leading-8 text-gray-300">
@@ -359,6 +373,12 @@ export default function ECRDataRecoveryPage() {
                   className="rounded-lg bg-lime-500 px-6 py-3 font-semibold text-gray-900 transition hover:bg-lime-400"
                 >
                   +91 78240 00011
+                </a>
+<a
+                  href="tel:+919941136404"
+                  className="rounded-lg bg-lime-500 px-6 py-3 font-semibold text-gray-900 transition hover:bg-lime-400"
+                >
+                  +91 99411 36404
                 </a>
 
                 <a
@@ -383,7 +403,7 @@ export default function ECRDataRecoveryPage() {
               </p>
 
               <h2 className="text-3xl font-bold text-gray-900 md:text-4xl">
-                Data Recovery â€“ Frequently Asked Questions
+                Data Recovery Ã¢â‚¬â€œ Frequently Asked Questions
               </h2>
             </div>
 
@@ -444,9 +464,23 @@ export default function ECRDataRecoveryPage() {
               >
                 Call Now
               </a>
+<a
+                href="tel:+919941136404"
+                className="rounded-lg bg-white px-7 py-3.5 font-semibold text-green-700 transition hover:bg-green-50"
+              >
+                Call Now
+              </a>
 
               <a
                 href="https://wa.me/917824000011"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg border border-white px-7 py-3.5 font-semibold text-white transition hover:bg-white/10"
+              >
+                WhatsApp
+              </a>
+<a
+                href="https://wa.me/919941136404"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-lg border border-white px-7 py-3.5 font-semibold text-white transition hover:bg-white/10"

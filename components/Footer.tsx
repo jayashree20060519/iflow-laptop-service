@@ -1,4 +1,4 @@
-
+﻿
 import Image from "next/image";
 import Link from "next/link";
 
@@ -58,7 +58,16 @@ export default function Footer() {
                 aria-label="Contact iFlow Systems on WhatsApp"
                 className="inline-flex items-center gap-2 rounded-full border border-[#A5D66A]/30 bg-[#80C41C] px-6 py-3 text-sm font-bold text-[#1F3025] shadow-lg shadow-[#80C41C]/10 transition duration-300 hover:-translate-y-1 hover:bg-[#A5D66A] hover:shadow-xl hover:shadow-[#80C41C]/20"
               >
-                💬 WhatsApp Us
+                ðŸ’¬ WhatsApp Us
+              </a>
+<a
+                href="https://wa.me/919941136404"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Contact iFlow Systems on WhatsApp"
+                className="inline-flex items-center gap-2 rounded-full border border-[#A5D66A]/30 bg-[#80C41C] px-6 py-3 text-sm font-bold text-[#1F3025] shadow-lg shadow-[#80C41C]/10 transition duration-300 hover:-translate-y-1 hover:bg-[#A5D66A] hover:shadow-xl hover:shadow-[#80C41C]/20"
+              >
+                ðŸ’¬ WhatsApp Us
               </a>
             </div>
           </div>
@@ -116,7 +125,7 @@ export default function Footer() {
 
               {/* Location */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">📍</span>
+                <span className="text-lg text-[#A5D66A]">ðŸ“</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -124,9 +133,9 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-2 text-sm leading-6 text-[#C3CEC0]">
-                    OMR – Thoraipakkam
+                    OMR â€“ Thoraipakkam
                     <br />
-                    ECR – Neelankarai
+                    ECR â€“ Neelankarai
                     <br />
                     Chennai, Tamil Nadu
                   </p>
@@ -135,7 +144,7 @@ export default function Footer() {
 
               {/* Phone */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">📞</span>
+                <span className="text-lg text-[#A5D66A]">ðŸ“ž</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -148,12 +157,18 @@ export default function Footer() {
                   >
                     +91 78240 00011
                   </a>
+<a
+                    href="tel:+919941136404"
+                    className="mt-2 block text-sm text-[#C3CEC0] transition hover:text-white"
+                  >
+                    +91 99411 36404
+                  </a>
                 </div>
               </div>
 
               {/* WhatsApp */}
               <div className="flex gap-3">
-                <span className="text-lg text-[#A5D66A]">💬</span>
+                <span className="text-lg text-[#A5D66A]">ðŸ’¬</span>
 
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#A5D66A]">
@@ -162,6 +177,14 @@ export default function Footer() {
 
                   <a
                     href="https://wa.me/917824000011"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 block text-sm text-[#C3CEC0] transition hover:text-white"
+                  >
+                    Chat with our team
+                  </a>
+<a
+                    href="https://wa.me/919941136404"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-2 block text-sm text-[#C3CEC0] transition hover:text-white"
@@ -179,7 +202,7 @@ export default function Footer() {
                 href="/book-service"
                 className="inline-flex items-center justify-center rounded-full border border-[#A5D66A]/40 bg-gradient-to-r from-[#80C41C] to-[#A5D66A] px-7 py-3.5 text-sm font-extrabold text-[#1F3025] shadow-lg shadow-[#80C41C]/15 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#80C41C]/25"
               >
-                Book a Service <span className="ml-2">→</span>
+                Book a Service <span className="ml-2">â†’</span>
               </Link>
             </div>
           </div>
@@ -192,7 +215,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-center sm:flex-row sm:text-left lg:px-8">
 
           <p className="text-xs text-[#AEBBAA]">
-            © {new Date().getFullYear()} iFlow Systems. All rights reserved.
+            Â© {new Date().getFullYear()} iFlow Systems. All rights reserved.
           </p>
 
           <p className="text-xs text-[#AEBBAA]">

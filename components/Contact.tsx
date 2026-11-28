@@ -191,6 +191,12 @@ Website contact enquiry.`;
                   >
                     +91 78240 00011
                   </a>
+<a
+                    href="tel:+919941136404"
+                    className="mt-1 block text-sm text-gray-600 transition hover:text-green-800"
+                  >
+                    +91 99411 36404
+                  </a>
                 </div>
               </div>
 
@@ -207,6 +213,14 @@ Website contact enquiry.`;
 
                   <a
                     href="https://wa.me/917824000011"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block text-sm text-gray-600 transition hover:text-green-800"
+                  >
+                    Chat with our team
+                  </a>
+<a
+                    href="https://wa.me/919941136404"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-1 block text-sm text-gray-600 transition hover:text-green-800"

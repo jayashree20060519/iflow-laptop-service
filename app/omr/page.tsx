@@ -1,4 +1,4 @@
-
+﻿
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -112,7 +112,7 @@ export default function OMRPage() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-4xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-green-700">
-              IFLOW SYSTEMS Â· OMR BRANCH Â· THORAIPAKKAM
+              IFLOW SYSTEMS Ã‚Â· OMR BRANCH Ã‚Â· THORAIPAKKAM
             </p>
 
             <h1 className="mt-4 text-4xl font-extrabold leading-tight text-gray-800 sm:text-5xl lg:text-6xl">
@@ -131,7 +131,13 @@ export default function OMRPage() {
                 href="tel:+917824000011"
                 className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
               >
-                ðŸ“ž Call OMR: 078240 00011
+                Ã°Å¸â€œÅ¾ Call OMR: 078240 00011
+              </a>
+<a
+                href="tel:+919941136404"
+                className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-green-800"
+              >
+                Ã°Å¸â€œÅ¾ Call OMR: 099411 36404
               </a>
 
               <a
@@ -140,14 +146,22 @@ export default function OMRPage() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
               >
-                ðŸ’¬ WhatsApp
+                Ã°Å¸â€™Â¬ WhatsApp
+              </a>
+<a
+                href="https://wa.me/919941136404"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border-2 border-green-600 bg-white px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
+              >
+                Ã°Å¸â€™Â¬ WhatsApp
               </a>
 
               <Link
                 href="/book-service"
                 className="rounded-full border-2 border-green-700 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-700 hover:text-white"
               >
-                ðŸš— Book Free Pickup
+                Ã°Å¸Å¡â€” Book Free Pickup
               </Link>
             </div>
           </div>
@@ -155,11 +169,11 @@ export default function OMRPage() {
           {/* STATS */}
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
-              ["â­", "4.9â˜…", "Google Rating"],
-              ["ðŸ’¬", "139+", "Reviews"],
-              ["ðŸ†", "14+", "Years Expertise"],
-              ["ðŸ’»", "20K+", "Laptops Repaired"],
-              ["ðŸš—", "FREE", "Pickup & Drop"],
+              ["Ã¢Â­Â", "4.9Ã¢Ëœâ€¦", "Google Rating"],
+              ["Ã°Å¸â€™Â¬", "139+", "Reviews"],
+              ["Ã°Å¸Ââ€ ", "14+", "Years Expertise"],
+              ["Ã°Å¸â€™Â»", "20K+", "Laptops Repaired"],
+              ["Ã°Å¸Å¡â€”", "FREE", "Pickup & Drop"],
             ].map(([icon, value, label]) => (
               <div
                 key={label}
@@ -198,7 +212,7 @@ export default function OMRPage() {
             {/* ADDRESS AND MAP */}
             <div className="rounded-3xl border border-gray-200 bg-[#F4F8F0] p-8">
               <h3 className="text-2xl font-bold text-gray-800">
-                ðŸ“ Branch Information
+                Ã°Å¸â€œÂ Branch Information
               </h3>
 
               <div className="mt-6 space-y-5">
@@ -221,6 +235,12 @@ export default function OMRPage() {
                   >
                     078240 00011
                   </a>
+<a
+                    href="tel:+919941136404"
+                    className="mt-1 inline-block font-semibold text-green-700 hover:text-green-900"
+                  >
+                    099411 36404
+                  </a>
                 </div>
 
                 <div>
@@ -228,9 +248,9 @@ export default function OMRPage() {
                     Working Hours
                   </p>
                   <p className="mt-1 text-gray-600">
-                    Monday â€“ Saturday: 10:00 AM â€“ 9:00 PM
+                    Monday Ã¢â‚¬â€œ Saturday: 10:00 AM Ã¢â‚¬â€œ 9:00 PM
                     <br />
-                    Sunday: 11:00 AM â€“ 5:00 PM
+                    Sunday: 11:00 AM Ã¢â‚¬â€œ 5:00 PM
                   </p>
                 </div>
               </div>
@@ -241,7 +261,7 @@ export default function OMRPage() {
                 rel="noopener noreferrer"
                 className="mt-7 inline-block rounded-full bg-green-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-green-800"
               >
-                ðŸ“ Get Directions
+                Ã°Å¸â€œÂ Get Directions
               </a>
 
               {/* GOOGLE MAP */}
@@ -259,7 +279,7 @@ export default function OMRPage() {
               </div>
 
               <p className="mt-3 text-center text-sm text-gray-500">
-                ðŸ“ Find our iFlow Systems OMR Branch in Thoraipakkam
+                Ã°Å¸â€œÂ Find our iFlow Systems OMR Branch in Thoraipakkam
               </p>
             </div>
 
@@ -271,14 +291,14 @@ export default function OMRPage() {
 
               <div className="mt-6 space-y-4">
                 {[
-                  "ðŸ” Free diagnosis before repair",
-                  "ðŸš— Free pickup and drop across selected OMR areas",
-                  "ðŸ”§ Experienced laptop repair technicians",
-                  "ðŸ›¡ï¸ 30-day service warranty",
-                  "âš¡ Same-day repairs for many common issues",
-                  "ðŸ”¬ Chip-level motherboard repair expertise",
-                  "ðŸ’» Dell, HP, Lenovo, Acer, Asus and other brands",
-                  "ðŸ’° Exact cost confirmed before repair",
+                  "Ã°Å¸â€Â Free diagnosis before repair",
+                  "Ã°Å¸Å¡â€” Free pickup and drop across selected OMR areas",
+                  "Ã°Å¸â€Â§ Experienced laptop repair technicians",
+                  "Ã°Å¸â€ºÂ¡Ã¯Â¸Â 30-day service warranty",
+                  "Ã¢Å¡Â¡ Same-day repairs for many common issues",
+                  "Ã°Å¸â€Â¬ Chip-level motherboard repair expertise",
+                  "Ã°Å¸â€™Â» Dell, HP, Lenovo, Acer, Asus and other brands",
+                  "Ã°Å¸â€™Â° Exact cost confirmed before repair",
                 ].map((item) => (
                   <p key={item} className="text-gray-700">
                     {item}
@@ -411,7 +431,7 @@ export default function OMRPage() {
               href="/book-service"
               className="rounded-full bg-white px-7 py-3.5 text-sm font-bold text-green-800 transition hover:bg-gray-100"
             >
-              ðŸš— Book Free Pickup
+              Ã°Å¸Å¡â€” Book Free Pickup
             </Link>
 
             <a
@@ -420,7 +440,15 @@ export default function OMRPage() {
               rel="noopener noreferrer"
               className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
             >
-              ðŸ’¬ WhatsApp OMR
+              Ã°Å¸â€™Â¬ WhatsApp OMR
+            </a>
+<a
+              href="https://wa.me/919941136404"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-green-800"
+            >
+              Ã°Å¸â€™Â¬ WhatsApp OMR
             </a>
           </div>
         </div>
@@ -435,7 +463,7 @@ export default function OMRPage() {
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-gray-800 sm:text-4xl">
-              OMR Laptop Repair â€“ Frequently Asked Questions
+              OMR Laptop Repair Ã¢â‚¬â€œ Frequently Asked Questions
             </h2>
           </div>
 
@@ -479,14 +507,20 @@ export default function OMRPage() {
               href="tel:+917824000011"
               className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
             >
-              ðŸ“ž 078240 00011
+              Ã°Å¸â€œÅ¾ 078240 00011
+            </a>
+<a
+              href="tel:+919941136404"
+              className="rounded-full bg-green-700 px-7 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-green-800"
+            >
+              Ã°Å¸â€œÅ¾ 099411 36404
             </a>
 
             <Link
               href="/book-service"
               className="rounded-full border-2 border-green-600 px-7 py-3.5 text-sm font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
             >
-              ðŸš— Book Free Pickup
+              Ã°Å¸Å¡â€” Book Free Pickup
             </Link>
           </div>
         </div>
